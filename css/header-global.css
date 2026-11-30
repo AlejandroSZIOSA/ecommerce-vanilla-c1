@@ -4,7 +4,7 @@ header {
   position: sticky;
   top: 0;
   color: #ffffff;
-  z-index: 1000;
+  z-index: 500;
 }
 
 .root-header {
@@ -27,7 +27,7 @@ header {
   flex-direction: column;
   gap: 5px;
   cursor: pointer;
-  z-index: 1000;
+  /*   z-index: 500; */
 }
 
 .hamburger-menu span {
@@ -66,7 +66,7 @@ header {
   text-align: center;
   background-color: var(--sub-header-bg-color);
   padding: 4px;
-  z-index: 0;
+  z-index: 500;
 }
 
 /* TABLET */

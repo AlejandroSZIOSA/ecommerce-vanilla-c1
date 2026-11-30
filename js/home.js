@@ -35,8 +35,10 @@ const getRelatedProducts = async function () {
         productItemEl.innerHTML = `
         <div class="card-root-container">
           <div class="home-page_card-inner__container">
-          <h3>${product.title}</h3>
-            <img src="${product.images[0]}" alt="${product.title}" />
+            <h3>${product.title}</h3>
+              <a href="../pages/details.html?id=${product.id}">
+                <img src="${product.images[0]}" alt="${product.title}"  />
+              </a>
             <p>${product.description}</p>
             <p> <strong> $${product.price} Kr</strong></p>
           </div>

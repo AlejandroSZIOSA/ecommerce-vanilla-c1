@@ -9,6 +9,7 @@ main {
   padding: 15px;
   background-color: var(--sub-header-bg-color);
   /* border-bottom: 2px solid #09251c; */
+  z-index: 500;
 }
 
 #searchForm {

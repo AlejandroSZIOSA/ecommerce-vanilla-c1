@@ -23,7 +23,7 @@
 }
 
 .home-page_intro-first__text {
-  top: 5%;
+  top: 3%;
   left: 4%;
 }
 
@@ -115,6 +115,9 @@
 
   .home-page_card-inner__container img {
     width: var(--tablet-desktop-images-width);
+  }
+  .home-page_card-inner__container p {
+    text-align: justify;
   }
 }
 

@@ -100,7 +100,7 @@ function renderDetailsPageContent(data) {
   });
 
   backBtnEl.addEventListener("click", () => {
-    window.location.href = "./catalog.html";
+    window.history.back();
   });
 }
 
