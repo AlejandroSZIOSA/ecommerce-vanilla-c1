@@ -31,22 +31,32 @@
       </div>
       <div class="sub-header">Catalog</div>
       <div class="catalogFilters">
-        <form id="searchForm">
-          <input type="search" id="searchInput" placeholder="Search products" />
-          <button type="submit">Search</button>
-        </form>
+        <div class="catalog-page_form__container">
+          <form id="searchForm">
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Search products"
+            />
+            <button type="submit">Search</button>
+          </form>
 
-        <select name="filterDropDown" id="filterDropDown">
-          <option>All</option>
-        </select>
+          <button id="showFiltersBtn"></button>
+        </div>
 
-        <select id="sortDropDown">
-          <option value="">Sort by...</option>
-          <option value="price-asc">Price: low to high</option>
-          <option value="price-desc">Price: high to low</option>
-          <option value="title-asc">Title: A–Z</option>
-          <option value="title-desc">Title: Z–A</option>
-        </select>
+        <div id="filtersContent" class="hide">
+          <select name="filterDropDown" id="filterDropDown">
+            <option>All</option>
+          </select>
+
+          <select id="sortDropDown">
+            <option value="">Sort by...</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="title-asc">Title: A–Z</option>
+            <option value="title-desc">Title: Z–A</option>
+          </select>
+        </div>
       </div>
     </header>
     <main id="catalogPageMain">

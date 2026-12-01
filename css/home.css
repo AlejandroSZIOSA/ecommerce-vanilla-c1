@@ -143,6 +143,10 @@
     padding: 15px 0;
   }
 
+  .home-page_card-inner__container img {
+    cursor: pointer;
+  }
+
   #homePageProductsList {
     grid-template-columns: repeat(
       auto-fit,
